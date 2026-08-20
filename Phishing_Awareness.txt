@@ -1,0 +1,19 @@
+Phishing Awareness Training
+Hazırlayan: Afiq Rasulov
+
+1. Fişinq (Phishing) nədir?
+İstifadəçiləri aldadaraq həssas məlumatları (şifrə, kart məlumatları) ələ keçirmək üçün edilən kiber hücum növüdür.
+
+2. Fişinqi necə tanımaq olar?
+- Şübhəli e-poçt ünvanları (rəsmi domain olmayanlar).
+- Təcili hərəkətə keçməyə məcbur edən mesajlar ("Hesabınız silinəcək!").
+- Yazı səhvləri ilə dolu mətnlər.
+- Şübhəli linklər (üzərinə gələndə fərqli ünvan görünməsi).
+
+3. Qorunma üsulları:
+- Linklərə klikləməyin, sayta birbaşa brauzerdən daxil olun.
+- İki faktorlu autentifikasiyanı (2FA) aktivləşdirin.
+- Şübhəli hallarda qurumun rəsmi nömrəsinə zəng edin.
+
+4. Nəticə:
+Həmişə ayıq-sayıq olun. "Təcili" və ya "Hədiyyə" başlıqlı mesajlara şübhə ilə yanaşın.
